@@ -1,1 +1,1 @@
-print("Hello from my first Azure container!")
+print("Hello from my first automated ACR Task!")
