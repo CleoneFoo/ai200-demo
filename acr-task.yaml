@@ -1,0 +1,7 @@
+version: v1.1.0
+
+steps:
+  - build: -t $Registry/inference-api:{{.Run.ID}} .
+  - cmd: $Registry/inference-api:{{.Run.ID}}
+  - push:
+      - $Registry/inference-api:{{.Run.ID}}
